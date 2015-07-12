@@ -1,6 +1,6 @@
 Welcome to the pydocmap wiki!
 
-![Sample tree map](https://github.com/jacksonofalltrades/pydocmap/blob/master/sample.png)
+![Sample tree map](https://github.com/jacksonofalltrades/pydocmap/blob/master/sample2.png)
 
 The goal of this project is to make use of d3js to visualize code trees and provide navigation through them and ultimately to aid in accessing code documentation.
 
