@@ -16,3 +16,4 @@ Future functionality:
 - More sophisticated calculation of reference counts
 - Support for showing functions as well as classes
 - Annotation and back-links from classes to code that references them
+- Support specifying a text file with a list of code root paths (one per line) to use to generate tree maps
