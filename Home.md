@@ -9,6 +9,7 @@ Currently, this is specifically written for visualizing python code trees and as
 Working Functionality:
 - Given the source root directory of a code tree, generate the metadata necessary to visualize the tree. The nodes in the tree are assigned values that are the calculated # of references to each class in the code tree (so classes referenced more frequently show up as larger boxes in the tree map).
 - Run a simple http server and display a d3js treemap of the generated code tree
+- Load and view multiple code trees. Simply pass multiple root dirs at once. They are cached so you only need pass them once
 
 Future functionality:
 - Leaf node classes will link to pydocs that are displayed in separate tabs or in dialogs
