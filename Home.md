@@ -1,5 +1,7 @@
 Welcome to the pydocmap wiki!
 
+![Sample tree map](https://github.com/jacksonofalltrades/pydocmap/blob/master/sample.png)
+
 The goal of this project is to make use of d3js to visualize code trees and provide navigation through them and ultimately to aid in accessing code documentation.
 
 Currently, this is specifically written for visualizing python code trees and assumes the use of classes as leaf nodes. There's no reason this couldn't be extended to visualize code trees for other languages.
